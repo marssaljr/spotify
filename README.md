@@ -26,9 +26,9 @@ A pixel-perfect clone of the Spotify home screen built with **Kotlin** and **Jet
 
 ## 📥 Download APK
 
-| Version            | Download                                                     | Size    | Min SDK              |
-|--------------------|--------------------------------------------------------------|---------|----------------------|
-| **v1.0.0 (Debug)** | [📱 Download APK](app/build/outputs/apk/debug/app-debug.apk) | ~3.5 MB | Android 7.0 (API 24) |
+| Version            | Download                                                     | Size    | Min SDK                 |
+|--------------------|--------------------------------------------------------------|---------|-------------------------|
+| **v1.0.0 (Debug)** | [📱 Download APK](https://github.com/marssaljr/spotify/releases/download/v1.0.0/app-release.apk) | ~8.29 MB | Android 17.0 (API 37.0) |
 
 > **Note:** The debug APK is available in the repository. For a release build, run `./gradlew assembleRelease`.
 
@@ -56,7 +56,7 @@ A pixel-perfect clone of the Spotify home screen built with **Kotlin** and **Jet
 | **Architecture**  | Single Activity + Compose    |
 | **Image Loading** | Coil 3                       |
 | **Build System**  | Gradle (KTS)                 |
-| **Min SDK**       | 24 (Android 7.0)             |
+| **Min SDK**       | 24 (Android 17.0)            |
 | **Target SDK**    | 37                           |
 | **Compile SDK**   | 37                           |
 | **Java Version**  | 11                           |
