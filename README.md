@@ -20,7 +20,7 @@ A pixel-perfect clone of the Spotify home screen built with **Kotlin** and **Jet
 
 ## 🎬 Development Video
 
-[![Watch the development process](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://youtube.com/watch?v=YOUR_VIDEO_ID)
+[![Watch the development process](screenshots/img_1.png)](https://onedrive.live.com/?photosData=%2Fshare%2F56F51BF5E5849404%21sdd299af048ae4c81896c2f53add52f6e%3Fithint%3Dvideo%26e%3D8BJkeR%26migratedtospo%3Dtrue&cid=56F51BF5E5849404&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy81NmY1MWJmNWU1ODQ5NDA0L0lRRHdtaW5kcmtpQlRJbHNMMU90MVM5dUFhOEdOVW55U1ZtVERWazhOM1k0UWxVP2U9OEJKa2VS&view=8)
 
 ---
 
